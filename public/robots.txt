@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arif201501.github.io/giftmatch-ai/sitemap.xml
